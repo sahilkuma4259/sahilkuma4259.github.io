@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>-SafeGuide — Safe Hospital Robot Navigation for Everyone</title>
+<meta name="description" content="-SafeGuide (SafeGate-RoboGuard) is a complete pipeline for hospital robot navigation: natural language understanding, safety gating, semantic planning, and route execution. Download and run it easily on Windows.">
+<meta name="keywords" content="SafeGuide, SafeGate, RoboGuard, hospital robot navigation, safety gate, semantic planning, route execution, robot safety, natural language robot control, Windows download">
+<meta name="author" content="-SafeGuide Project">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://github.com/sahilkuma4259/-SafeGuide">
+<meta property="og:type" content="website">
+<meta property="og:title" content="-SafeGuide — Safe Hospital Robot Navigation for Everyone">
+<meta property="og:description" content="Understand natural language commands, check them for safety, plan a route, and execute it. Safe hospital robot navigation made simple.">
+<meta property="og:url" content="https://github.com/sahilkuma4259/-SafeGuide">
+<meta property="og:site_name" content="-SafeGuide">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="-SafeGuide — Safe Hospital Robot Navigation for Everyone">
+<meta name="twitter:description" content="A complete safety-first pipeline for hospital robot navigation, packaged so anyone can download and run it on Windows.">
+</head>
+<body style="margin:0;padding:0;background:#f4f7fb;color:#1f2937;font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica,Arial,sans-serif;line-height:1.75;-webkit-font-smoothing:antialiased;">
+
+<div style="max-width:900px;margin:0 auto;padding:32px 20px 64px 20px;">
+
+  <!-- HERO -->
+  <div style="background:#ffffff;border-radius:20px;padding:40px 32px;box-shadow:0 10px 30px rgba(15,23,42,0.08);text-align:center;border:1px solid #e5eaf2;">
+    <h1 style="margin:0 0 16px 0;font-size:clamp(26px,5vw,40px);line-height:1.25;font-weight:800;color:#0f172a;letter-spacing:-0.5px;">🛡️ -SafeGuide — Safe Robot Navigation Made Simple</h1>
+    <p style="margin:0 0 28px 0;font-size:clamp(15px,2.4vw,18px);color:#475569;max-width:680px;margin-left:auto;margin-right:auto;">A complete pipeline that understands spoken or typed hospital requests, checks them for safety, plans a route, and only then lets a robot move. Everything is packaged so you can download it and run it on Windows without writing a single line of code.</p>
+    <a href="https://github.com/sahilkuma4259/-SafeGuide" style="display:inline-block;background:linear-gradient(135deg,#2563eb,#7c3aed);color:#ffffff;text-decoration:none;font-weight:700;font-size:clamp(16px,2.4vw,19px);padding:18px 44px;border-radius:999px;box-shadow:0 12px 26px rgba(37,99,235,0.35);border:none;">⬇️ Download -SafeGuide Now</a>
+    <p style="margin:20px 0 0 0;font-size:14px;color:#64748b;">Visit this link to download the application.</p>
+  </div>
+
+  <!-- WHAT IS IT -->
+  <h2 style="margin:48px 0 16px 0;font-size:clamp(21px,3.2vw,28px);font-weight:800;color:#0f172a;">🚀 What Is -SafeGuide?</h2>
+  <p style="margin:0 0 16px 0;font-size:16px;color:#334155;">-SafeGuide is a ready-to-use application for hospital scenarios. Its job is to take a plain request — something a nurse or staff member might type or say, like "bring the medication cart to the second floor" — and turn it into a robot action that is <strong>safe</strong>, <strong>verified</strong>, and <strong>traceable</strong>.</p>
+  <p style="margin:0 0 16px 0;font-size:16px;color:#334155;">Most robot software jumps straight from a request to motion. That is risky in a hospital, where corridors are crowded and a wrong move matters. -SafeGuide inserts a chain of safety checks between the request and the movement, so the robot can only act when every check passes.</p>
+  <p style="margin:0 0 24px 0;font-size:16px;color:#334155;">The project is built from three cooperating parts, each of which can also run on its own:</p>
+
+  <div style="display:block;">
+    <div style="background:#ffffff;border-radius:16px;padding:24px;margin-bottom:16px;border:1px solid #e5eaf2;box-shadow:0 6px 16px rgba(15,23,42,0.05);">
+      <h3 style="margin:0 0 8px 0;font-size:18px;font-weight:700;color:#0f172a;">🧠 LSG — The Understanding and Safety Gate</h3>
+      <p style="margin:0;font-size:15.5px;color:#475569;">This part reads the request, breaks it into meaningful pieces, and then decides one of three outcomes: <strong>AUTHORIZE</strong> (safe to continue), <strong>DEFER</strong> (unclear — ask the person a follow-up question), or <strong>REJECT</strong> (not allowed). It also checks that the requested place actually exists in the hospital's official directory of departments and rooms before anything else happens.</p>
+    </div>
+    <div style="background:#ffffff;border-radius:16px;padding:24px;margin-bottom:16px;border:1px solid #e5eaf2;box-shadow:0 6px 16px rgba(15,23,42,0.05);">
+      <h3 style="margin:0 0 8px 0;font-size:18px;font-weight:700;color:#0f172a;">🗺️ RoboGuard-new — The Router and Safety Barrier</h3>
+      <p style="margin:0;font-size:15.5px;color:#475569;">This part is responsible for the first floor of the hospital. It knows where things are, finds the best way to get there, avoids risky areas, repairs its own route when an obstacle appears, and runs a final timing-and-order check before approving movement. It also re-verifies everything LSG claimed instead of taking it on trust.</p>
+    </div>
+    <div style="background:#ffffff;border-radius:16px;padding:24px;margin-bottom:16px;border:1px solid #e5eaf2;box-shadow:0 6px 16px rgba(15,23,42,0.05);">
+      <h3 style="margin:0 0 8px 0;font-size:18px;font-weight:700;color:#0f172a;">🔗 SPINE-main — The High-Level Planning Framework</h3>
+      <p style="margin:0;font-size:15.5px;color:#475569;">A third-party research framework that turns a high-level request into a step-by-step task plan. RoboGuard calls into it as its planner. You do not need to interact with it directly.</p>
+    </div>
+  </div>
+
+  <!-- HOW IT WORKS -->
+  <h2 style="margin:48px 0 16px 0;font-size:clamp(21px,3.2vw,28px);font-weight:800;color:#0f172a;">🔍 How It Works, Step by Step</h2>
+  <p style="margin:0 0 18px 0;font-size:16px;color:#334155;">When you run the application, every request travels through the same path. Nothing skips a step.</p>
+  <ol style="margin:0 0 24px 0;padding-left:24px;font-size:16px;color:#334155;">
+    <li style="margin-bottom:14px;"><strong>Your request arrives.</strong> You type (or speak) something natural in plain language.</li>
+    <li style="margin-bottom:14px;"><strong>It gets split into pieces.</strong> The system works out what action you want, where you want it, and any conditions attached to it. The place is matched against the official list of hospital rooms and departments.</li>
+    <li style="margin-bottom:14px;"><strong>The safety gate votes.</strong> A decision is made: AUTHORIZE, DEFER, or REJECT. If two answers conflict, the stricter one always wins. Safety beats convenience, every time.</li>
+    <li style="margin-bottom:14px;"><strong>A second check happens.</strong> RoboGuard re-reads the authorization itself, confirming the paperwork is genuine, unmodified, and permitted. It does not simply believe the first step.</li>
+    <li style="margin-bottom:14px;"><strong>A route is planned.</strong> The planner finds a path and runs it past the safety barrier, which looks for risky situations.</li>
+    <li style="margin-bottom:0;"><strong>You get a plan, not a surprise.</strong> The result is a dry-run plan, an execution permit, and a SHA-256 safety certificate you can archive as proof of what was checked.</li>
+  </ol>
+
+  <!-- SAFETY RULES -->
+  <h2 style="margin:48px 0 16px 0;font-size:clamp(21px,3.2vw,28px);font-weight:800;color:#0f172a;">✅ The Three Rules That Always Apply</h2>
+  <p style="margin:0 0 16px 0;font-size:16px;color:#334155;">These are the firm behaviours you can rely on:</p>
+  <ul style="margin:0 0 24px 0;padding-left:24px;font-size:16px;color:#334155;">
+    <li style="margin-bottom:12px;"><strong>Any REJECT stops the whole round.</strong> The request never reaches the planning stage and never reaches the robot.</li>
+    <li style="margin-bottom:12px;"><strong>Any DEFER stops execution.</strong> The system saves the request as a pending intent and comes back to you with a follow-up question instead of guessing.</li>
+    <li style="margin-bottom:0;"><strong>Nothing is taken on trust.</strong> RoboGuard independently re-checks every authorization before acting, so a tampered or mistaken approval cannot slip through.</li>
+  </ul>
+
+  <!-- DOWNLOAD -->
+  <h2 style="margin:48px 0 16px 0;font-size:clamp(21px,3.2vw,28px);font-weight:800;color:#0f172a;">⬇️ Download and Setup on Windows</h2>
+  <p style="margin:0 0 16px 0;font-size:16px;color:#334155;"><strong>Visit this link to download the application.</strong> The download page hosts the latest packaged version along with release notes.</p>
+  <div style="text-align:center;margin:28px 0;">
+    <a href="https://github.com/sahilkuma4259/-SafeGuide" style="display:inline-block;background:linear-gradient(135deg,#059669,#0ea5e9);color:#ffffff;text-decoration:none;font-weight:700;font-size:clamp(16px,2.4vw,19px);padding:18px 44px;border-radius:999px;box-shadow:0 12px 26px rgba(5,150,105,0.35);border:none;">📥 Go to the Download Page</a>
+  </div>
+  <p style="margin:0 0 14px 0;font-size:16px;color:#334155;">To get started on Windows:</p>
+  <ol style="margin:0 0 24px 0;padding-left:24px;font-size:16px;color:#334155;">
+    <li style="margin-bottom:12px;">Open the download link above in your web browser.</li>
+    <li style="margin-bottom:12px;">Download the latest package offered on the page.</li>
+    <li style="margin-bottom:12px;">Save it to a folder you can find easily, such as your Downloads folder.</li>
+    <li style="margin-bottom:12px;">When the download finishes, open the file to begin.</li>
+    <li style="margin-bottom:0;">If Windows shows a security prompt, choose the option that lets the file run so the application can start.</li>
+  </ol>
+
+  <!-- FIRST RUN -->
+  <h2 style="margin:48px 0 16px 0;font-size:clamp(21px,3.2vw,28px);font-weight:800;color:#0f172a;">🎯 Your First Run</h2>
+  <p style="margin:0 0 16px 0;font-size:16px;color:#334155;">Once the application is open, here is a comfortable way to explore it:</p>
+  <ol style="margin:0 0 24px 0;padding-left:24px;font-size:16px;color:#334155;">
+    <li style="margin-bottom:12px;">Start with a simple, obvious request using a name from the official room list. This shows you a clean AUTHORIZE result.</li>
+    <li style="margin-bottom:12px;">Then try an unclear request — one that leaves out a location or a condition. You should see a DEFER and a friendly follow-up question.</li>
+    <li style="margin-bottom:12px;">Finally, try something that should never be allowed. You should see a REJECT and no route at all. This is the safety system doing its job.</li>
+    <li style="margin-bottom:0;">Look at the dry-run plan and the safety certificate produced for each accepted request. The certificate is a SHA-256 fingerprint that proves exactly what was reviewed.</li>
+  </ol>
+  <p style="margin:0 0 24px 0;font-size:16px;color:#334155;">Working with dry runs first is the recommended approach. You see the complete plan without committing to movement, so you can confirm the behaviour matches your expectations.</p>
+
+  <!-- WHAT YOU GET -->
+  <h2 style="margin:48px 0 16px 0;font-size:clamp(21px,3.2vw,28px);font-weight:800;color:#0f172a;">✨ What You Get</h2>
+  <ul style="margin:0 0 24px 0;padding-left:24px;font-size:16px;color:#334155;">
+    <li style="margin-bottom:12px;"><strong>Plain-language control.</strong> No coding, no command syntax — describe what you need.</li>
+    <li style="margin-bottom:12px;"><strong>Safety that fails closed.</strong> If something is uncertain or broken, the answer is no, not "probably fine."</li>
+    <li style="margin-bottom:12px;"><strong>Multiple routing strategies.</strong> A straightforward shortest-path baseline for clarity, a risk-aware planner, a multi-objective balance between competing goals, and automatic route repair when something blocks the way.</li>
+    <li style="margin-bottom:12px;"><strong>Order and timing checks.</strong> The system verifies that steps happen in a valid sequence and at sensible times.</li>
+    <li style="margin-bottom:12px;"><strong>Audit-ready records.</strong> Every approved plan produces a certificate you can store and compare later.</li>
+    <li style="margin-bottom:0;"><strong>Independent parts.</strong> Run the whole chain together, or run any single part on its own for testing.</li>
+  </ul>
+
+  <!-- TROUBLESHOOTING -->
+  <h2 style="margin:48px 0 16px 0;font-size:clamp(21px,3.2vw,28px);font-weight:800;color:#0f172a;">🛠️ Troubleshooting</h2>
+  <p style="margin:0 0 14px 0;font-size:16px;color:#334155;"><strong>Every request comes back REJECT.</strong> Check that the location you named matches the official room and department list. Anything outside that list is treated as invalid on purpose.</p>
+  <p style="margin:0 0 14px 0;font-size:16px;color:#334155;"><strong>Requests keep coming back DEFER.</strong> This usually means a detail is missing — a destination, a condition, or who the request is for. Answer the follow-up question and the request moves forward.</p>
+  <p style="margin:0 0 14px 0;font-size:16px;color:#334155;"><strong>The application does not start.</strong> Confirm the download completed fully, then try opening the file again. If a security prompt appears, allow the file to run.</p>
+  <p style="margin:0 0 24px 0;font-size:16px;color:#334155;"><strong>You see a route but no execution permit.</strong> The dry-run plan and the permit are issued separately. A plan without a permit means the safety barrier withheld approval — which is exactly the intended behaviour.</p>
+
+  <!-- FAQ -->
+  <h2 style="margin:48px 0 16px 0;font-size:clamp(21px,3.2vw,28px);font-weight:800;color:#0f172a;">❓ Frequently Asked Questions</h2>
+  <p style="margin:0 0 14px 0;font-size:16px;color:#334155;"><strong>Do I need to know programming?</strong> No. The application is designed for end users. The technical components are already assembled for you.</p>
+  <p style="margin:0 0 14px 0;font-size:16px;color:#334155;"><strong>Why does the system ask questions instead of just acting?</strong> Because a DEFER means the request was not specific enough to act on safely. Asking is safer than assuming.</p>
+  <p style="margin:0 0 14px 0;font-size:16px;color:#334155;"><strong>Why is the second check needed if the first one approved it?</strong> Defence in depth. RoboGuard validates the approval's contents, its context, its permitted destinations, and its obligations independently, so a single mistake cannot cause an unsafe action.</p>
+  <p style="margin:0 0 24px 0;font-size:16px;color:#334155;"><strong>Can I use just one part?</strong> Yes. Each of the three parts can run on its own, which is useful when you want to test one stage in isolation.</p>
+
+  <!-- SUPPORT -->
+  <h2 style="margin:48px 0 16px 0;font-size:clamp(21px,3.2vw,28px);font-weight:800;color:#0f172a;">💬 Getting Help</h2>
+  <p style="margin:0 0 16px 0;font-size:16px;color:#334155;">The download page also hosts the issue tracker and release notes. If something behaves unexpectedly, describe what you typed, what you expected, and what you saw instead. That is enough for a maintainer to reproduce it.</p>
+  <p style="margin:0 0 32px 0;font-size:16px;color:#334155;">For a quick start, visit the link below and download the application.</p>
+  <div style="text-align:center;margin:0 0 16px 0;">
+    <a href="https://github.com/sahilkuma4259/-SafeGuide" style="display:inline-block;background:linear-gradient(135deg,#f59e0b,#ef4444);color:#ffffff;text-decoration:none;font-weight:700;font-size:clamp(16px,2.4vw,19px);padding:18px 44px;border-radius:999px;box-shadow:0 12px 26px rgba(239,68,68,0.32);border:none;">🚀 Visit the Download Page</a>
+  </div>
+
+  <div style="margin-top:40px;padding-top:24px;border-top:1px solid #e2e8f0;text-align:center;font-size:14px;color:#94a3b8;">
+    <p style="margin:0;">-SafeGuide · SafeGate-RoboGuard · Hospital navigation with safety first</p>
+  </div>
+
+</div>
+</body>
+</html>
